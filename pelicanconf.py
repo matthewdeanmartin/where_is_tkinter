@@ -47,7 +47,8 @@ ARTICLE_URL = 'articles/{slug}/'
 ARTICLE_SAVE_AS = 'articles/{slug}/index.html'
 
 # Disable authors, categories, tags and archives
-DIRECT_TEMPLATES = []
+DIRECT_TEMPLATES = ['sitemap']
+SITEMAP_SAVE_AS = 'sitemap.xml'
 ARCHIVES_SAVE_AS = ''
 AUTHOR_SAVE_AS = ''
 AUTHORS_SAVE_AS = ''
